@@ -5,9 +5,9 @@ Página principal do PharmaQ, publicada pelo GitHub Pages (branch `main`, raiz).
 - `index.html`: página única com os botões **Entrar** e **Criar conta**, que levam ao sistema em `https://app.pharmaquality.com.br` (hospedado no Render).
 - `CNAME`: domínio personalizado `pharmaquality.com.br`.
 
-## DNS (registro.br)
+## DNS (Cloudflare)
 
-Domínio raiz `pharmaquality.com.br`, registros A para o GitHub Pages:
+O DNS do domínio está no Cloudflare. Domínio raiz `pharmaquality.com.br`, registros A para o GitHub Pages, **com o proxy desligado (nuvem cinza)** para o GitHub emitir o certificado HTTPS:
 
 ```
 185.199.108.153
@@ -16,6 +16,6 @@ Domínio raiz `pharmaquality.com.br`, registros A para o GitHub Pages:
 185.199.111.153
 ```
 
-`www` (CNAME) → `kfsoftw.github.io`
+`www` (CNAME, proxy desligado) → `kfsoftw.github.io`
 
 `app` (CNAME) → endereço do serviço no Render, configurado também como domínio personalizado no painel do Render.
